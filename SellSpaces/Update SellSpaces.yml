@@ -1,0 +1,27 @@
+info:
+  name: Update SellSpaces
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: http://localhost:3000/api/sellspaces/update
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "_id": "6b22a3226d7d339b9ae879f4",
+        "etat": "neuf",
+        "prix": 7600
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
