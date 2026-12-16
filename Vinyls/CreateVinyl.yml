@@ -1,0 +1,27 @@
+info:
+  name: CreateVinyl
+  type: http
+  seq: 10
+
+http:
+  method: POST
+  url: http://localhost:3000/api/vinyls/
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "genre": "Rap",
+        "artiste": "Orelsan",
+        "album": "Le Chant des Sirènes"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

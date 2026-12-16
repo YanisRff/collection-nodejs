@@ -1,0 +1,25 @@
+info:
+  name: DeleteVinyl
+  type: http
+  seq: 11
+
+http:
+  method: DELETE
+  url: http://localhost:3000/api/vinyls/delete
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "vinyl_id": "6b20191d5f4aec8ea293062c"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

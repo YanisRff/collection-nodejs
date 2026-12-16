@@ -1,0 +1,25 @@
+info:
+  name: Add Vinyl to Library
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:3000/api/accounts/library/add
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "vinyl_id": "6b1fe3598b70a693108beeb2"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

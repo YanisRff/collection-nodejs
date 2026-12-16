@@ -1,0 +1,16 @@
+info:
+  name: AllVinyls
+  type: http
+  seq: 9
+
+http:
+  method: GET
+  url: http://localhost:3000/api/vinyls/display
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

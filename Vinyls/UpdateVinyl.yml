@@ -1,0 +1,28 @@
+info:
+  name: UpdateVinyl
+  type: http
+  seq: 12
+
+http:
+  method: POST
+  url: http://localhost:3000/api/vinyls/update
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "vinyl_id": "6b2019a95f4aec8ea293062d",
+        "genre": "Rap",
+        "artiste": "Orelsan",
+        "album": "Le Terre est ronde"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

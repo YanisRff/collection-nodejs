@@ -1,0 +1,25 @@
+info:
+  name: Remove Vinyl from Library
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:3000/api/accounts/library/remove
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "vinyl_id": "6b1fe3598b70a693108beeb2"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

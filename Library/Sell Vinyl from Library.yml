@@ -1,0 +1,27 @@
+info:
+  name: Sell Vinyl from Library
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: http://localhost:3000/api/accounts/library/sell
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "vinyl_id": "6b1fe3598b70a693108beeb2",
+        "price": "2000",
+        "etat": "tres-bon"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

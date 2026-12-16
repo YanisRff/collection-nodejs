@@ -1,0 +1,26 @@
+info:
+  name: VinylleByArtisteAndAlbum
+  type: http
+  seq: 7
+
+http:
+  method: GET
+  url: http://localhost:3000/api/vinyls/display
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "album": "Discovery",
+        "artiste": "Daft Punk"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
